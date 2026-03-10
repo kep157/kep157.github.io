@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kaitlyn Persaud</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div id="cursor"></div>
+  <div id="cursor-trail"></div>
+
+  <!-- Grain -->
+  <div class="grain"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo magnetic" data-magnetic>KP</a>
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-a">About</a></li>
+        <li><a href="#experience" class="nav-a">Experience</a></li>
+        <li><a href="#projects" class="nav-a">Projects</a></li>
+        <li><a href="#skills" class="nav-a">Skills</a></li>
+        <li><a href="#contact" class="nav-cta magnetic" data-magnetic>Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#experience" class="mobile-link">Experience</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">
+        <span class="eyebrow-item">Jersey City, NJ</span>
+        <span class="eyebrow-sep">·</span>
+        <span class="eyebrow-item">Rutgers Business School</span>
+        <span class="eyebrow-sep">·</span>
+        <span class="eyebrow-item">Class of 2028</span>
+      </p>
+
+      <div class="hero-name-wrap">
+        <h1 class="hero-name">
+          <span class="name-line" data-text="Kaitlyn">Kaitlyn</span>
+          <span class="name-line italic" data-text="Persaud">Persaud</span>
+        </h1>
+      </div>
+
+      <p class="hero-role" id="hero-scramble">Supply Chain Management &amp; Business Leadership</p>
+
+      <div class="hero-actions">
+        <a href="#experience" class="btn-primary magnetic" data-magnetic>
+          <span class="btn-text">View Experience</span>
+          <span class="btn-fill"></span>
+        </a>
+        <a href="#contact" class="btn-ghost magnetic" data-magnetic>
+          <span class="btn-text">Get In Touch</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- floating stats -->
+    <div class="hero-stat-float top-right">
+      <span class="hsf-num" data-count="3.66" data-decimals="2">0</span>
+      <span class="hsf-label">GPA</span>
+    </div>
+    <div class="hero-stat-float bottom-left">
+      <span class="hsf-num" data-count="4" data-decimals="0">0</span>
+      <span class="hsf-label">Roles</span>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <div class="scroll-track"><div class="scroll-thumb"></div></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-band">
+    <div class="marquee-inner">
+      <span>Business Development</span><span class="mx">✦</span>
+      <span>Supply Chain</span><span class="mx">✦</span>
+      <span>Healthcare Admin</span><span class="mx">✦</span>
+      <span>Operations</span><span class="mx">✦</span>
+      <span>B2B Outreach</span><span class="mx">✦</span>
+      <span>Team Leadership</span><span class="mx">✦</span>
+      <span>Dean's List</span><span class="mx">✦</span>
+      <span>Business Development</span><span class="mx">✦</span>
+      <span>Supply Chain</span><span class="mx">✦</span>
+      <span>Healthcare Admin</span><span class="mx">✦</span>
+      <span>Operations</span><span class="mx">✦</span>
+      <span>B2B Outreach</span><span class="mx">✦</span>
+      <span>Team Leadership</span><span class="mx">✦</span>
+      <span>Dean's List</span><span class="mx">✦</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about" class="section-dark">
+    <div class="container">
+      <div class="section-label-row reveal">
+        <span class="sec-num">01</span>
+        <span class="sec-name">About</span>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="about-layout">
+        <div class="about-left">
+          <h2 class="section-heading reveal delay-1">
+            Built for<br />impact, driven<br /><em>by curiosity.</em>
+          </h2>
+          <div class="about-img-block reveal delay-2">
+            <div class="about-img-inner">
+              <div class="img-placeholder">
+                <span>KP</span>
+              </div>
+              <div class="img-tag">Rutgers · '28</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-right">
+          <p class="body-text reveal delay-2">
+            I'm a sophomore at Rutgers Business School pursuing Supply Chain Management &amp; Business Leadership, maintaining a 3.66 GPA with Dean's List recognition every semester.
+          </p>
+          <p class="body-text reveal delay-3">
+            My experience spans B2B sales, healthcare administration, community education, and youth advocacy. I thrive where precision and clear communication make the difference — from ICU floors to sales pipelines.
+          </p>
+
+          <div class="about-stats reveal delay-3">
+            <div class="stat">
+              <span class="stat-n counter" data-target="3.66" data-decimals="2">0</span>
+              <span class="stat-l">GPA</span>
+            </div>
+            <div class="stat-div"></div>
+            <div class="stat">
+              <span class="stat-n counter" data-target="4" data-decimals="0">0</span>
+              <span class="stat-l">Roles</span>
+            </div>
+            <div class="stat-div"></div>
+            <div class="stat">
+              <span class="stat-n counter" data-target="2028" data-decimals="0">0</span>
+              <span class="stat-l">Grad Year</span>
+            </div>
+          </div>
+
+          <div class="about-meta reveal delay-4">
+            <div class="meta-row">
+              <span class="meta-k">Education</span>
+              <span class="meta-v">Rutgers Business School, NJ</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-k">Status</span>
+              <span class="meta-v">Open to internships &amp; roles</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-k">Languages</span>
+              <span class="meta-v">English (Fluent) · Spanish (Limited)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section-black">
+    <div class="container">
+      <div class="section-label-row reveal">
+        <span class="sec-num">02</span>
+        <span class="sec-name">Experience</span>
+        <div class="sec-line"></div>
+      </div>
+      <h2 class="section-heading reveal delay-1">Where I've<br /><em>made a difference.</em></h2>
+
+      <div class="exp-list">
+
+        <div class="exp-item reveal" data-tilt>
+          <div class="exp-meta">
+            <span class="exp-date">Jan 2026 — Present</span>
+            <span class="exp-badge">Current</span>
+          </div>
+          <div class="exp-content">
+            <div class="exp-title-row">
+              <h3>Business Development Intern</h3>
+              <span class="exp-co">Inzollo · Remote</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Conduct outbound outreach via cold calls and email campaigns to generate new B2B leads</li>
+              <li>Research prospective clients and market opportunities to support revenue growth</li>
+              <li>Schedule product demos and introductory meetings for senior leadership</li>
+              <li>Assist Head of Business Development with pipeline tracking and daily sales ops</li>
+            </ul>
+          </div>
+          <div class="exp-arrow">↗</div>
+        </div>
+
+        <div class="exp-item reveal delay-1" data-tilt>
+          <div class="exp-meta">
+            <span class="exp-date">Sept 2024 — Present</span>
+            <span class="exp-badge">Current</span>
+          </div>
+          <div class="exp-content">
+            <div class="exp-title-row">
+              <h3>Operations Assistant</h3>
+              <span class="exp-co">Livingston Student Center · Piscataway, NJ</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Greeted and assisted students, guests, and staff with a professional demeanor</li>
+              <li>Scheduled appointments, answered phones, and managed desk communications</li>
+              <li>Processed event space reservations and supported on-site activities</li>
+              <li>Maintained a secure reception area, managing keys and access control</li>
+            </ul>
+          </div>
+          <div class="exp-arrow">↗</div>
+        </div>
+
+        <div class="exp-item reveal delay-2" data-tilt>
+          <div class="exp-meta">
+            <span class="exp-date">May 2025 — Sept 2025</span>
+          </div>
+          <div class="exp-content">
+            <div class="exp-title-row">
+              <h3>ICU/CCU Unit Secretary</h3>
+              <span class="exp-co">Jersey City Medical Center · Jersey City, NJ</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Managed patient records, admissions, and discharges in compliance with HIPAA</li>
+              <li>Coordinated communication between nurses, physicians, and healthcare staff</li>
+              <li>Relayed critical messages and maintained smooth flow in high-acuity environments</li>
+              <li>Scheduled diagnostic tests, procedures, and follow-up appointments for patients</li>
+            </ul>
+          </div>
+          <div class="exp-arrow">↗</div>
+        </div>
+
+        <div class="exp-item reveal delay-3" data-tilt>
+          <div class="exp-meta">
+            <span class="exp-date">June 2024 — Aug 2024</span>
+          </div>
+          <div class="exp-content">
+            <div class="exp-title-row">
+              <h3>Teacher's Aide</h3>
+              <span class="exp-co">Kearny Public Schools · Kearny, NJ</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Assisted lead teacher with classroom management for 20 students</li>
+              <li>Supported lesson delivery and reinforced key concepts individually</li>
+              <li>Monitored progress and provided one-on-one academic and behavioral support</li>
+              <li>Communicated with staff and parents to promote student success</li>
+            </ul>
+          </div>
+          <div class="exp-arrow">↗</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section-surface">
+    <div class="container">
+      <div class="section-label-row reveal">
+        <span class="sec-num">03</span>
+        <span class="sec-name">Projects</span>
+        <div class="sec-line"></div>
+      </div>
+      <h2 class="section-heading reveal delay-1">Work I'm<br /><em>proud of.</em></h2>
+
+      <div class="proj-grid">
+        <div class="proj-card reveal delay-1">
+          <div class="proj-card-bg"></div>
+          <div class="proj-number">001</div>
+          <div class="proj-body">
+            <h3>Metanoia Youth Project</h3>
+            <p class="proj-desc">
+              A youth-led social media platform championing mental health awareness and global issues, built to genuinely resonate with Gen Z through intentional strategy and data-driven growth.
+            </p>
+            <ul class="proj-points">
+              <li>Managed content strategy and coordinated a cross-functional team</li>
+              <li>Implemented performance tracking across interactive campaigns</li>
+              <li>Grew outreach by adapting strategy based on audience engagement data</li>
+            </ul>
+          </div>
+          <div class="proj-footer">
+            <div class="proj-tags">
+              <span>Social Media</span>
+              <span>Mental Health</span>
+              <span>Content Strategy</span>
+              <span>Team Leadership</span>
+            </div>
+            <div class="proj-cta">View Project ↗</div>
+          </div>
+        </div>
+
+        <!-- Placeholder card for future project -->
+        <div class="proj-card proj-placeholder reveal delay-2">
+          <div class="proj-placeholder-inner">
+            <span class="ph-label">Next Project</span>
+            <span class="ph-sub">Coming Soon</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section-black">
+    <div class="container">
+      <div class="section-label-row reveal">
+        <span class="sec-num">04</span>
+        <span class="sec-name">Skills</span>
+        <div class="sec-line"></div>
+      </div>
+      <h2 class="section-heading reveal delay-1">Tools &amp;<br /><em>capabilities.</em></h2>
+    </div>
+
+    <!-- Horizontal scroll strip -->
+    <div class="skills-scroll-outer reveal delay-2">
+      <div class="skills-scroll-track" id="skillsTrack">
+        <div class="skill-block">
+          <span class="skill-block-cat">Software</span>
+          <span class="skill-block-name">Microsoft Word</span>
+        </div>
+        <div class="skill-block">
+          <span class="skill-block-cat">Software</span>
+          <span class="skill-block-name">PowerPoint</span>
+        </div>
+        <div class="skill-block">
+          <span class="skill-block-cat">Software</span>
+          <span class="skill-block-name">Excel</span>
+        </div>
+        <div class="skill-block">
+          <span class="skill-block-cat">Software</span>
+          <span class="skill-block-name">Google Suite</span>
+        </div>
+        <div class="skill-block">
+          <span class="skill-block-cat">Industry</span>
+          <span class="skill-block-name">EMR Software</span>
+        </div>
+        <div class="skill-block">
+          <span class="skill-block-cat">Industry</span>
+          <span class="skill-block-name">POS Systems</span>
+        </div>
+        <div class="skill-block">
+          <span class="skill-block-cat">Industry</span>
+          <span class="skill-block-name">Pipeline Tracking</span>
+        </div>
+        <div class="skill-block">
+          <span class="skill-block-cat">Professional</span>
+          <span class="skill-block-name">B2B Outreach</span>
+        </div>
+        <div class="skill-block">
+          <span class="skill-block-cat">Professional</span>
+          <span class="skill-block-name">Cold Calling</span>
+        </div>
+        <div class="skill-block">
+          <span class="skill-block-cat">Professional</span>
+          <span class="skill-block-name">HIPAA Compliance</span>
+        </div>
+        <div class="skill-block">
+          <span class="skill-block-cat">Professional</span>
+          <span class="skill-block-name">Team Leadership</span>
+        </div>
+        <div class="skill-block">
+          <span class="skill-block-cat">Professional</span>
+          <span class="skill-block-name">Event Coordination</span>
+        </div>
+        <!-- duplicate for infinite scroll -->
+        <div class="skill-block">
+          <span class="skill-block-cat">Software</span>
+          <span class="skill-block-name">Microsoft Word</span>
+        </div>
+        <div class="skill-block">
+          <span class="skill-block-cat">Software</span>
+          <span class="skill-block-name">PowerPoint</span>
+        </div>
+        <div class="skill-block">
+          <span class="skill-block-cat">Software</span>
+          <span class="skill-block-name">Excel</span>
+        </div>
+        <div class="skill-block">
+          <span class="skill-block-cat">Software</span>
+          <span class="skill-block-name">Google Suite</span>
+        </div>
+        <div class="skill-block">
+          <span class="skill-block-cat">Industry</span>
+          <span class="skill-block-name">EMR Software</span>
+        </div>
+        <div class="skill-block">
+          <span class="skill-block-cat">Industry</span>
+          <span class="skill-block-name">POS Systems</span>
+        </div>
+        <div class="skill-block">
+          <span class="skill-block-cat">Industry</span>
+          <span class="skill-block-name">Pipeline Tracking</span>
+        </div>
+        <div class="skill-block">
+          <span class="skill-block-cat">Professional</span>
+          <span class="skill-block-name">B2B Outreach</span>
+        </div>
+        <div class="skill-block">
+          <span class="skill-block-cat">Professional</span>
+          <span class="skill-block-name">Cold Calling</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Skill bars -->
+    <div class="container">
+      <div class="skill-bars reveal delay-3">
+        <div class="skill-bar-item">
+          <div class="sbi-top"><span>B2B &amp; Sales Operations</span><span class="sbi-pct">85%</span></div>
+          <div class="sbi-track"><div class="sbi-fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="sbi-top"><span>Healthcare Administration</span><span class="sbi-pct">90%</span></div>
+          <div class="sbi-track"><div class="sbi-fill" data-width="90"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="sbi-top"><span>Operations &amp; Coordination</span><span class="sbi-pct">88%</span></div>
+          <div class="sbi-track"><div class="sbi-fill" data-width="88"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="sbi-top"><span>Content Strategy &amp; Social Media</span><span class="sbi-pct">80%</span></div>
+          <div class="sbi-track"><div class="sbi-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="sbi-top"><span>Microsoft &amp; Google Suite</span><span class="sbi-pct">92%</span></div>
+          <div class="sbi-track"><div class="sbi-fill" data-width="92"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section-dark">
+    <div class="container">
+      <div class="section-label-row reveal">
+        <span class="sec-num">05</span>
+        <span class="sec-name">Contact</span>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="contact-layout">
+        <div class="contact-left reveal delay-1">
+          <h2 class="contact-heading">Let's<br /><em>connect.</em></h2>
+          <p class="contact-sub">Open to internships, part-time roles, and meaningful conversations.</p>
+        </div>
+        <div class="contact-right reveal delay-2">
+          <a href="mailto:kaitpersaud@gmail.com" class="c-item magnetic" data-magnetic>
+            <span class="c-label">Email</span>
+            <span class="c-val">kaitpersaud@gmail.com</span>
+            <span class="c-arrow">↗</span>
+          </a>
+          <a href="tel:2015893294" class="c-item magnetic" data-magnetic>
+            <span class="c-label">Phone</span>
+            <span class="c-val">(201) 589-3294</span>
+            <span class="c-arrow">↗</span>
+          </a>
+          <a href="https://www.linkedin.com/in/kaitlynpersaud" target="_blank" rel="noopener" class="c-item magnetic" data-magnetic>
+            <span class="c-label">LinkedIn</span>
+            <span class="c-val">View Profile</span>
+            <span class="c-arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Big ambient text -->
+    <div class="contact-bg-text" aria-hidden="true">KP</div>
+  </section>
+
+  <footer>
+    <span>© 2025 Kaitlyn Persaud</span>
+    <span>·</span>
+    <span>Jersey City, NJ</span>
+    <span>·</span>
+    <span>Rutgers Business School</span>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
